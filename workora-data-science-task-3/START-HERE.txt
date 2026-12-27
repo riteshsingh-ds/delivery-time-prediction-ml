@@ -1,0 +1,97 @@
+WORKORA TASK KIT
+Data Science - Task 3 of 7: Predicting Delivery Times with Feature Engineering
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will predict how many minutes a made-up food delivery takes. Start with
+a baseline that always predicts the average, create new features from the
+order time and the traffic (never from the delivery time itself), and
+compare a linear model with a random forest in one scikit-learn pipeline,
+using 5-fold cross-validation and a final test score in minutes.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-delivery-model-guide.pdf
+    What the data shows, baselines, features and leakage, pipelines and
+    cross-validation with diagrams, the results to expect, how to read the
+    linear model, and common problems.
+- 2-delivery-model-starter.ipynb
+    A Python notebook that loads the data, sets up the split and the
+    pipeline, and leaves the plots, the features, the baseline, the random
+    forest and your explanations for you, with a check cell.
+- ds_delivery_times_v1.csv
+    The data: 2,000 made-up food deliveries (order time, zone, distance,
+    weather, traffic, items, vehicle and the minutes each took). A few
+    weather and traffic cells are empty on purpose.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-delivery-model-guide.pdf, especially "Leakage" and "One pipeline
+    for every step".
+2.  Open 2-delivery-model-starter.ipynb in Colab, upload
+    ds_delivery_times_v1.csv, then Runtime, Run all.
+3.  Plot delivery time against distance, hour and weather, and note what you
+    see.
+4.  Create the features and write why each could help.
+5.  Score the baseline, add the random forest, and compare the models with
+    cross-validation.
+6.  Write which model you would use and why, run the check cell, then share
+    the notebook.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook or GitHub repository link with your features, pipeline
+  and results table.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] No feature is built from delivery_minutes.
+[ ] The test rows were used only once, for the final scores.
+[ ] The results table has the baseline and both models, in minutes.
+[ ] The link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    (and the data file, if any).
+- pandas: working with dates and times
+    https://pandas.pydata.org/docs/user_guide/timeseries.html
+    The .dt accessor (hour, day_of_week), date ranges, asfreq and rolling
+    averages.
+- scikit-learn: pipelines and ColumnTransformer
+    https://scikit-learn.org/stable/modules/compose.html
+    Joining filling, encoding and the model into one object, with columns
+    treated differently.
+- scikit-learn: cross-validation
+    https://scikit-learn.org/stable/modules/cross_validation.html
+    cross_val_score, k-fold splits and why the test rows stay untouched.
+- scikit-learn: random forests
+    https://scikit-learn.org/stable/modules/ensemble.html#random-forests
+    How a random forest averages many decision trees, and its main settings.
+- scikit-learn: scoring names
+    https://scikit-learn.org/stable/modules/model_evaluation.html
+    Why errors are reported as neg_mean_absolute_error, and what MAE and
+    MAPE measure.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person or
+  business and is for learning only.
+- The notebook runs in Google Colab or Jupyter. In Colab: Upload notebook
+  (on the start page, or File, then Upload notebook); open the Files panel
+  (the folder in the left-hand bar), add the data file, and only then choose
+  Runtime, Run all.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
